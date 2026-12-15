@@ -1,4 +1,5 @@
-require("dotenv").config();
+require('dotenv').config();
+console.log("MongoDB URI loaded:", !!process.env.MONGO_URI);
 const express = require("express");
 const connectDB = require("./config/db");
 
